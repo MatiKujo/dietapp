@@ -1,0 +1,13 @@
+Aplikacja dietetyczna (Zapotrzebowanie kaloryczne) 
+
+Baza danych: Posiłek (nazwa, makroskładniki, kalorie), Dziennik (data, spożyte posiłki). 
+
+Webowe UI: Widok dodawania posiłku do dnia i podgląd na wykres/pasek postępu kalorii. 
+
+Algorytm: Wyliczanie dziennego zapotrzebowania kalorycznego (BMR) na podstawie wagi, wzrostu, wieku, płci oraz weryfikacja, ile % dziennego zapotrzebowania stanowią wpisane posiłki. 
+
+REST + Swagger: Endpoint GET pobierający podsumowanie makroskładników dla danego dnia. 
+
+Security: Użytkownik widzi wyłącznie swój dziennik posiłków i ustawienia wagi. 
+
+Test: Testy jednostkowe kalkulatora równania Harrisa-Benedicta (BMR) i sumowania makroskładników.
